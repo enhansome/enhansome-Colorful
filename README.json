@@ -129,8 +129,8 @@
                 "id": 262684004,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-20T13:39:57Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-29T08:42:19Z",
+                "open_issues": 5,
                 "owner": "ricokahler",
                 "repo": "color2k",
                 "stars": 633,
@@ -359,7 +359,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:04:47.145Z",
+    "last_updated": "2026-11-29T17:04:03.233Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources to choose your next color scheme",
