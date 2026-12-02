@@ -21,7 +21,7 @@
                 "open_issues": 2,
                 "owner": "lokesh",
                 "repo": "color-thief",
-                "stars": 13669,
+                "stars": 13673,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:18:04.732Z"
@@ -359,7 +359,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:35:22.493Z",
+    "last_updated": "2026-12-02T05:59:46.223Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources to choose your next color scheme",
@@ -371,7 +371,7 @@
       "open_issues": 20,
       "owner": "Siddharth11",
       "repo": "Colorful",
-      "stars": 1334,
+      "stars": 1335,
       "topics": [
         "articles",
         "awesome",
