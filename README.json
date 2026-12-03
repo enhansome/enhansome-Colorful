@@ -21,7 +21,7 @@
                 "open_issues": 2,
                 "owner": "lokesh",
                 "repo": "color-thief",
-                "stars": 13673,
+                "stars": 13675,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:18:04.732Z"
@@ -67,7 +67,7 @@
                 "open_issues": 110,
                 "owner": "bgrins",
                 "repo": "TinyColor",
-                "stars": 5249,
+                "stars": 5250,
                 "topics": [
                   "color",
                   "javascript"
@@ -91,7 +91,7 @@
                 "open_issues": 21,
                 "owner": "jiffyclub",
                 "repo": "palettable",
-                "stars": 818,
+                "stars": 819,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:18:04.732Z"
@@ -133,7 +133,7 @@
                 "open_issues": 5,
                 "owner": "ricokahler",
                 "repo": "color2k",
-                "stars": 633,
+                "stars": 634,
                 "topics": [
                   "chroma-js",
                   "color",
@@ -359,7 +359,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T05:59:46.223Z",
+    "last_updated": "2026-12-03T10:29:27.620Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources to choose your next color scheme",
@@ -368,10 +368,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2025-03-13T19:24:54Z",
-      "open_issues": 20,
+      "open_issues": 21,
       "owner": "Siddharth11",
       "repo": "Colorful",
-      "stars": 1335,
+      "stars": 1336,
       "topics": [
         "articles",
         "awesome",
