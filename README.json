@@ -21,7 +21,7 @@
                 "open_issues": 2,
                 "owner": "lokesh",
                 "repo": "color-thief",
-                "stars": 13675,
+                "stars": 13684,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:18:04.732Z"
@@ -42,7 +42,7 @@
                 "open_issues": 29,
                 "owner": "sarcadass",
                 "repo": "granim.js",
-                "stars": 5293,
+                "stars": 5292,
                 "topics": [
                   "animation",
                   "fluid",
@@ -64,10 +64,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2024-06-26T15:48:44Z",
-                "open_issues": 110,
+                "open_issues": 115,
                 "owner": "bgrins",
                 "repo": "TinyColor",
-                "stars": 5250,
+                "stars": 5248,
                 "topics": [
                   "color",
                   "javascript"
@@ -88,10 +88,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2025-08-23T21:23:36Z",
-                "open_issues": 21,
+                "open_issues": 23,
                 "owner": "jiffyclub",
                 "repo": "palettable",
-                "stars": 819,
+                "stars": 818,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:18:04.732Z"
@@ -129,11 +129,11 @@
                 "id": 262684004,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T08:42:19Z",
+                "last_commit": "2026-12-31T18:52:47Z",
                 "open_issues": 5,
                 "owner": "ricokahler",
                 "repo": "color2k",
-                "stars": 634,
+                "stars": 635,
                 "topics": [
                   "chroma-js",
                   "color",
@@ -166,7 +166,7 @@
                 "open_issues": 2,
                 "owner": "LukyVj",
                 "repo": "colofilter.css",
-                "stars": 618,
+                "stars": 617,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:18:04.732Z"
@@ -208,7 +208,7 @@
                 "open_issues": 6,
                 "owner": "cdonohue",
                 "repo": "polychrome",
-                "stars": 287,
+                "stars": 286,
                 "topics": [
                   "color",
                   "color-manipulation",
@@ -316,7 +316,7 @@
                 "open_issues": 0,
                 "owner": "satya164",
                 "repo": "pigment",
-                "stars": 18,
+                "stars": 17,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:18:04.732Z"
@@ -359,7 +359,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T10:29:27.620Z",
+    "last_updated": "2027-01-01T16:50:13.987Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome resources to choose your next color scheme",
@@ -368,10 +368,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2025-03-13T19:24:54Z",
-      "open_issues": 21,
+      "open_issues": 29,
       "owner": "Siddharth11",
       "repo": "Colorful",
-      "stars": 1336,
+      "stars": 1340,
       "topics": [
         "articles",
         "awesome",
