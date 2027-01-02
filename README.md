@@ -5,7 +5,7 @@
 # Awesome Colorful with stars
 
 **A curated list of awesome resources to choose your next color scheme.**
-Inspired by the **[awesome](https://github.com/sindresorhus/awesome) ⭐ 562,399 | 🐛 101 | 📅 2026-09-02** list. Please read the **[contribution guidelines](contributing.md)** before contributing.
+Inspired by the **[awesome](https://github.com/sindresorhus/awesome) ⭐ 563,014 | 🐛 101 | 📅 2026-09-02** list. Please read the **[contribution guidelines](contributing.md)** before contributing.
 
 ## Table of Contents
 
@@ -24,7 +24,7 @@ Inspired by the **[awesome](https://github.com/sindresorhus/awesome) ⭐ 562,399
 * [TinyColor](https://github.com/bgrins/TinyColor) ⭐ 5,248 | 🐛 115 | 🌐 JavaScript | 📅 2024-06-26 - Fast, small color manipulation and conversion for JavaScript.
 * [Palettable](https://github.com/jiffyclub/palettable) ⭐ 818 | 🐛 23 | 🌐 Python | 📅 2025-08-23 - Palettable (formerly brewer2mpl) is a library of color palettes for Python
 * [Colorify.js](https://github.com/LukyVj/Colorify.js) ⭐ 796 | 🐛 13 | 🌐 HTML | 📅 2021-04-02 - Simple, customizable, tiny JavaScript color extractor.
-* [color2k](https://github.com/ricokahler/color2k) ⭐ 635 | 🐛 5 | 🌐 TypeScript | 📅 2026-12-31 - A color parsing and manipulation lib.
+* [color2k](https://github.com/ricokahler/color2k) ⭐ 635 | 🐛 2 | 🌐 TypeScript | 📅 2027-01-02 - A color parsing and manipulation lib.
 * [Colofilter.css](https://github.com/LukyVj/colofilter.css) ⭐ 617 | 🐛 2 | 🌐 CSS | 📅 2021-04-02 - Duotone filters made with CSS.
 * [Coloor](https://github.com/krasimir/coloor) ⭐ 328 | 🐛 0 | 🌐 JavaScript | 📅 2016-04-19 - Image preloading utility.
 * [Polychrome](https://github.com/cdonohue/polychrome) ⭐ 286 | 🐛 6 | 🌐 TypeScript | 📅 2018-02-11 - A small library for parsing and manipulating colors.
@@ -98,7 +98,7 @@ Inspired by the **[awesome](https://github.com/sindresorhus/awesome) ⭐ 562,399
 * [ColorClaim](http://www.vanschneider.com/colors) - Subtle color combinations.
 * [WebGradients](https://webgradients.com/) - A free collection of 180 linear gradients.
 * [Dave Green's 'cubehelix' colour scheme](http://www.mrao.cam.ac.uk/~dag/CUBEHELIX/) - Resources for the cubehelix family of colour schemes.
-* [Color Name List](https://github.com/meodai/color-names/) ⭐ 3,133 | 🐛 9 | 🌐 JavaScript | 📅 2026-12-31 - Huge curated list of unique color names.
+* [Color Name List](https://github.com/meodai/color-names/) ⭐ 3,134 | 🐛 6 | 🌐 JavaScript | 📅 2027-01-02 - Huge curated list of unique color names.
 * [Realtime Colors](https://www.realtimecolors.com) - Visualize Your Colors & Fonts On a Real Site.
 * [InclusiveColors](https://www.inclusivecolors.com/) - Create custom accessible Tailwind-style color palettes, with WCAG/APCA contrast checks and live previews on a mockup.
 * [ColorMagic](https://colormagic.app) - Generate color palettes with AI. Enter any keyword and generate a matching color palette.
@@ -143,4 +143,4 @@ Inspired by the **[awesome](https://github.com/sindresorhus/awesome) ⭐ 562,399
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
